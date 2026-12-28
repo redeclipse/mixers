@@ -14,7 +14,7 @@ licensing criteria.
 The mixers here are generated from the player model, each fitted to its UVs
 and to the first person hands.
 
-softhero, lines
+softhero, lines, mime
     Created by Ludwig "SniperGoth" Boscolo
     Creative Commons Attribution ShareAlike 3.0 License (CC-BY-SA)
 
